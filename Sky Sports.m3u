@@ -1,0 +1,5 @@
+#EXTM3U
+#EXTINF:-1, Sky Sports Main Event
+#EXTVLCOPT:http-referrer=https://player.licenses4.me/
+#EXTVLCOPT:http-user-agent=Mozilla/5.0
+https://networkbest.ru.com/cdn/premium38/chunks.m3u8
